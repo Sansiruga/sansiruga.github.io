@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.sansiruga.twa",
+        "sha256_cert_fingerprints": ["1C:01:D7:6A:17:AE:CB:F1:B8:65:D1:BC:2C:32:90:D8:23:25:91:11:CB:AB:CE:60:EC:89:84:29:78:2D:87:67"]
+      }
+    }]
